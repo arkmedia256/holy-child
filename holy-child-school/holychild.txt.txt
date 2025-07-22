@@ -1,0 +1,12 @@
+holy-child-school/
+├── index.html          # Home page
+├── about.html          # About Us page
+├── academics.html      # Academics page
+├── admissions.html     # Admissions page
+├── gallery.html        # Photo Gallery
+├── contact.html        # Contact Us page
+├── css/
+│   └── style.css       # Main stylesheet
+├── js/
+│   └── script.js       # Main JavaScript file
+└── images/             # All website images
